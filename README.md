@@ -31,7 +31,7 @@ Currently developing skills in Python, data analysis, and foundational machine l
 <div align="center">
 
 ### Portfolio Website  
-🔗 https://nafis-ak.github.io/asif-portfolio/
+🔗 [https://nafis-ak.github.io/asif-portfolio/](https://nafis-ak.github.io/)
 
 ### LogicScript Compiler  
 🔗 https://github.com/nafis-ak/LogicScript-Compiler
