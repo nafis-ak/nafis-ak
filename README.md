@@ -18,7 +18,7 @@
 
   <!-- QUICK ANCHOR PILLS -->
   <p align="center">
-    <a href="#-quick-snapshot"><code>Quick Snapshot</code></a> &bull;
+    <a href="#-core-specializations"><code>Specializations</code></a> &bull;
     <a href="#-core-tech-stack"><code>Tech Stack</code></a> &bull;
     <a href="#-featured-engineering-projects"><code>Projects</code></a> &bull;
     <a href="#-interactive-deep-dives"><code>Deep Dives</code></a> &bull;
@@ -30,31 +30,37 @@
 
 ---
 
-### ⚡ Quick Snapshot
+### 🌟 Core Specializations
 
-```typescript
-// asif.ts — Developer Profile & Architecture Matrix
-const engineer: FullStackAIEngineer = {
-  name: "Md. Asif Khandoker",
-  role: "Full-Stack Software Engineer & Applied AI Practitioner",
-  location: "Dhaka, Bangladesh",
-  portfolio: "https://nafis-ak.github.io/",
-  
-  stack: {
-    frontend: ["React", "TypeScript", "Next.js", "TailwindCSS"],
-    backend:  ["Node.js", "Express", "FastAPI", "PostgreSQL", "MySQL"],
-    ai_ml:    ["PyTorch", "Scikit-Learn", "OpenCV", "Explainable AI (SHAP)"]
-  },
+<p align="center">
+  <img src="https://img.shields.io/badge/Repositories-16%2B_Projects-38bdf8?style=flat-square&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Expertise-Full--Stack_%26_AI-0284c7?style=flat-square&logo=visualstudiocode&logoColor=white" />
+  <img src="https://img.shields.io/badge/Education-Computer_Science_%26_Engineering-7dd3fc?style=flat-square&logo=academia&logoColor=0b1b33" />
+  <img src="https://img.shields.io/badge/Focus-Scalable_Intelligent_Systems-38bdf8?style=flat-square" />
+</p>
 
-  architectures: [
-    "Multi-Branch Enterprise POS & Inventory Platforms",
-    "Clinical Decision Support & Explainable Healthcare AI",
-    "Custom Programming Language Compilers & AST Runtimes"
-  ],
-
-  currentMission: "Engineering scalable intelligent systems that solve real operational bottlenecks 🚀"
-};
-```
+<table width="100%">
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <br />
+      <img src="https://img.shields.io/badge/Full--Stack%20Systems-38bdf8?style=for-the-badge&logo=react&logoColor=white" /><br /><br />
+      <b>Enterprise Web Platforms</b>
+      <p>Architecting multi-branch retail POS, real-time inventory ledgers, and hospital management systems with React, TypeScript, Node.js &amp; PostgreSQL.</p>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <br />
+      <img src="https://img.shields.io/badge/Applied%20AI%20%26%20ML-0284c7?style=for-the-badge&logo=pytorch&logoColor=white" /><br /><br />
+      <b>Explainable Clinical AI</b>
+      <p>Developing transparent healthcare diagnostic models (XAI with SHAP/LIME), clinical decision-support tools, and natural language sentiment clustering.</p>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <br />
+      <img src="https://img.shields.io/badge/Compilers%20%26%20Core-7dd3fc?style=for-the-badge&logo=openjdk&logoColor=0b1b33" /><br /><br />
+      <b>Language &amp; Runtime Design</b>
+      <p>Built <b>LogicScript</b> from scratch in Java with lexical tokenizer, recursive-descent AST parser, type checker, and virtual runtime execution.</p>
+    </td>
+  </tr>
+</table>
 
 ---
 
