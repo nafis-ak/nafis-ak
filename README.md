@@ -1,70 +1,76 @@
 <div align="center">
 
-  <!-- CLEAN LIGHT SKY BLUE HEADER BANNER -->
+  <!-- LIGHT SKY BLUE WAVING HEADER -->
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0284c7,50:38bdf8,100:7dd3fc&height=180&section=header&text=Md.%20Asif%20Khandoker&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Software%20Engineer%20%7C%20Applied%20AI%20Practitioner&descSize=16&descColor=f0f9ff&descAlignY=62&descAlign=50" width="100%" alt="Header Banner" />
 
-  <!-- DYNAMIC TYPING SUBTITLE -->
-  <a href="https://nafis-ak.github.io/asif-portfolio/">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=19&duration=2500&pause=1000&color=38bdf8&center=true&vCenter=true&width=780&lines=Full-Stack+Engineer+%7C+React%2C+TypeScript%2C+Node.js;Applied+AI+%26+Machine+Learning+Practitioner;Building+Scalable+Multi-Branch+Enterprise+Software;Designing+Explainable+AI+(XAI)+Healthcare+Models;Crafting+Custom+Language+Compilers+%26+AST+Engines" alt="Typing SVG" />
+  <!-- DYNAMIC ROTATING SUBTITLE -->
+  <a href="https://nafis-ak.github.io/">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=18&duration=2400&pause=1000&color=38bdf8&center=true&vCenter=true&width=750&lines=Full-Stack+Engineer+%7C+React%2C+TypeScript%2C+Node.js;Applied+AI+%26+Deep+Learning+Practitioner;Building+Multi-Branch+Enterprise+POS+Systems;Designing+Explainable+AI+(XAI)+Clinical+Models;Creator+of+LogicScript+Compiler+%26+AST+Engine" alt="Typing SVG" />
   </a>
 
+  <!-- INTERACTIVE KPI STATUS BAR -->
   <p align="center">
-    <strong>Computer Science &amp; Engineering Student &bull; Full-Stack Builder &bull; AI/ML Researcher</strong><br />
-    Based in Dhaka, Bangladesh &bull; Passionate about transforming operational complexity into elegant, scalable software.
+    <a href="https://nafis-ak.github.io/"><img src="https://img.shields.io/badge/Portfolio-nafis--ak.github.io-38bdf8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+    <a href="https://www.linkedin.com/in/md-asif-khandoker-004431336/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+    <a href="mailto:asifkhandoker87@gmail.com"><img src="https://img.shields.io/badge/Gmail-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+    <img src="https://img.shields.io/badge/Location-Dhaka%2C_Bangladesh-0284c7?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
   </p>
 
-  <!-- QUICK ACTION BADGES -->
+  <!-- QUICK ANCHOR PILLS -->
   <p align="center">
-    <a href="https://www.linkedin.com/in/md-asif-khandoker-004431336/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-    <a href="https://nafis-ak.github.io/asif-portfolio/"><img src="https://img.shields.io/badge/Portfolio-Live_Site-38bdf8?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-    <a href="mailto:asifkhandoker87@gmail.com"><img src="https://img.shields.io/badge/Email-Get_in_Touch-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-    <img src="https://img.shields.io/badge/Location-Dhaka%2C_Bangladesh-0284c7?style=flat-square&logo=googlemaps&logoColor=white" alt="Location" />
-    <img src="https://img.shields.io/badge/Status-Open_for_Opportunities-10B981?style=flat-square" alt="Status" />
+    <a href="#-quick-snapshot"><code>Quick Snapshot</code></a> &bull;
+    <a href="#-core-tech-stack"><code>Tech Stack</code></a> &bull;
+    <a href="#-featured-engineering-projects"><code>Projects</code></a> &bull;
+    <a href="#-interactive-deep-dives"><code>Deep Dives</code></a> &bull;
+    <a href="#-activity--stats"><code>Analytics</code></a> &bull;
+    <a href="#-lets-connect"><code>Connect</code></a>
   </p>
 
 </div>
 
 ---
 
-### 👨‍💻 About Me
+### ⚡ Quick Snapshot
 
-- 🚀 **Full-Stack Engineering:** Experienced in building robust, production-ready web platforms from scratch. Architected **71 MART**, a multi-branch enterprise POS &amp; Inventory management system with role-based access, inventory ledgers, and fast checkout.
-- 🧠 **Applied AI &amp; Machine Learning:** Focused on practical AI solutions—specifically **Explainable AI (XAI)** in clinical healthcare diagnostics, predictive analytics, and natural language sentiment processing.
-- ⚙️ **Compilers &amp; Low-Level Runtimes:** Created **LogicScript**, an independent programming language compiler featuring tokenizer, recursive-descent AST parser, and evaluation runtime in Java.
-- 🔭 **Current Focus:** Enterprise healthcare platforms, intelligent agentic workflows, and distributed microservice APIs.
-- 💡 **Core Mindset:** Writing clean, maintainable, production-ready code with an emphasis on developer experience, security, and performance.
+```typescript
+// asif.ts — Developer Profile & Architecture Matrix
+const engineer: FullStackAIEngineer = {
+  name: "Md. Asif Khandoker",
+  role: "Full-Stack Software Engineer & Applied AI Practitioner",
+  location: "Dhaka, Bangladesh",
+  portfolio: "https://nafis-ak.github.io/",
+  
+  stack: {
+    frontend: ["React", "TypeScript", "Next.js", "TailwindCSS"],
+    backend:  ["Node.js", "Express", "FastAPI", "PostgreSQL", "MySQL"],
+    ai_ml:    ["PyTorch", "Scikit-Learn", "OpenCV", "Explainable AI (SHAP)"]
+  },
+
+  architectures: [
+    "Multi-Branch Enterprise POS & Inventory Platforms",
+    "Clinical Decision Support & Explainable Healthcare AI",
+    "Custom Programming Language Compilers & AST Runtimes"
+  ],
+
+  currentMission: "Engineering scalable intelligent systems that solve real operational bottlenecks 🚀"
+};
+```
 
 ---
 
 ### 🛠️ Core Tech Stack
 
-#### 💻 Programming Languages
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,typescript,javascript,java,cpp,bash" alt="Languages" />
-</p>
+<div align="center">
 
-#### 🌐 Full-Stack &amp; Frontend
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css,vite" alt="Frontend" />
-</p>
+| Domain | Technologies &amp; Frameworks |
+| :--- | :--- |
+| **Languages** | <img src="https://skillicons.dev/icons?i=python,typescript,javascript,java,cpp,bash" alt="Languages" /> |
+| **Frontend &amp; UI** | <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css,vite" alt="Frontend" /> |
+| **Backend &amp; DB** | <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,postgres,mysql,supabase" alt="Backend" /> |
+| **AI, ML &amp; Data** | <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,scikitlearn,opencv" alt="AI & ML" /> |
+| **DevOps &amp; Cloud** | <img src="https://skillicons.dev/icons?i=git,github,docker,linux,postman,vscode" alt="DevOps" /> |
 
-#### ⚙️ Backend, APIs &amp; Databases
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,postgres,mysql,supabase" alt="Backend & Databases" />
-</p>
-
-#### 🤖 AI, Machine Learning &amp; Data Science
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,scikitlearn,opencv" alt="AI & ML" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" height="40" alt="Pandas" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" height="40" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Explainable_AI_(XAI)-0284c7?style=flat-square&logo=probot&logoColor=white" height="40" alt="XAI" />
-</p>
-
-#### 🔧 Tools, Cloud &amp; DevOps
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,postman,vscode" alt="Tools & DevOps" />
-</p>
+</div>
 
 ---
 
@@ -74,62 +80,48 @@
   <tr>
     <td width="50%" valign="top">
       <h4>🛒 <a href="https://github.com/nafis-ak/71-MART-POS-System">71 MART — Multi-Branch Enterprise POS</a></h4>
-      <p>Full-scale Point of Sale &amp; Inventory Management platform supporting multi-branch retail operations, barcode billing, real-time inventory ledger, and granular role permissions.</p>
+      <p>Multi-branch retail management system with barcode billing, inventory ledgers, and granular role permissions.</p>
       <p>
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-        <img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white" />
-        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-        <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" />
+        <code>React</code> &bull; <code>TypeScript</code> &bull; <code>Node.js</code> &bull; <code>PostgreSQL</code>
       </p>
     </td>
     <td width="50%" valign="top">
       <h4>🧠 <a href="https://github.com/nafis-ak/ClusterMind-Smart-Polling-AI-Analytics">ClusterMind — Smart Polling &amp; AI Analytics</a></h4>
-      <p>AI-powered polling and sentiment analysis platform designed to cluster real-time user feedback, detect opinion trends, and deliver live analytics dashboards.</p>
+      <p>AI polling platform clustering user opinions in real-time with sentiment analysis and interactive dashboards.</p>
       <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-        <img src="https://img.shields.io/badge/NLP-Sentiment-38bdf8?style=flat-square" />
+        <code>Python</code> &bull; <code>FastAPI</code> &bull; <code>NLP</code> &bull; <code>React</code>
       </p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>🔬 <a href="https://github.com/nafis-ak/AI-Based-Anemia-Detection">Explainable AI (XAI) Clinical Diagnostic Model</a></h4>
-      <p>Clinical decision-support diagnostic system trained on patient clinical parameters with Explainable AI (SHAP/LIME) feature attribution for transparent medical insights.</p>
+      <h4>🔬 <a href="https://github.com/nafis-ak/AI-Based-Anemia-Detection">Explainable AI (XAI) Diagnostic System</a></h4>
+      <p>Clinical decision-support diagnostic system with transparent SHAP/LIME feature attribution for doctors.</p>
       <p>
-        <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
-        <img src="https://img.shields.io/badge/SHAP%20%2F%20XAI-0284c7?style=flat-square" />
-        <img src="https://img.shields.io/badge/Healthcare_AI-10B981?style=flat-square" />
+        <code>Scikit-Learn</code> &bull; <code>XAI / SHAP</code> &bull; <code>Healthcare AI</code>
       </p>
     </td>
     <td width="50%" valign="top">
-      <h4>⚙️ <a href="https://github.com/nafis-ak/LogicScript-Compiler">LogicScript — Custom Language Compiler</a></h4>
-      <p>A custom programming language compiler built from scratch featuring lexical tokenization, recursive-descent AST parsing, type checking, and virtual runtime execution.</p>
+      <h4>⚙️ <a href="https://github.com/nafis-ak/LogicScript-Compiler">LogicScript — Custom Compiler &amp; Runtime</a></h4>
+      <p>Custom language compiler featuring lexical tokenization, AST parser, type checker, and virtual runtime evaluation.</p>
       <p>
-        <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-        <img src="https://img.shields.io/badge/Compiler_Design-4B5563?style=flat-square" />
-        <img src="https://img.shields.io/badge/AST%20Parser-38bdf8?style=flat-square" />
+        <code>Java</code> &bull; <code>Compiler Design</code> &bull; <code>AST Engine</code>
       </p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>🤖 <a href="https://github.com/nafis-ak/DeadlineSyncAI">DeadlineSyncAI — Telegram Task Bot</a></h4>
-      <p>AI-powered Telegram productivity agent that parses natural language task deadlines, integrates scheduling alerts, and manages dynamic task priority queues.</p>
+      <h4>🤖 <a href="https://github.com/nafis-ak/DeadlineSyncAI">DeadlineSyncAI — Intelligent Task Bot</a></h4>
+      <p>Telegram productivity bot that parses natural language deadlines and manages dynamic task priority queues.</p>
       <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-        <img src="https://img.shields.io/badge/Telegram_API-26A5E4?style=flat-square&logo=telegram&logoColor=white" />
-        <img src="https://img.shields.io/badge/Automation-10B981?style=flat-square" />
+        <code>Python</code> &bull; <code>Telegram API</code> &bull; <code>Automation</code>
       </p>
     </td>
     <td width="50%" valign="top">
-      <h4>🌐 <a href="https://nafis-ak.github.io/asif-portfolio/">Interactive Personal Portfolio</a></h4>
-      <p>Modern glassmorphism developer portfolio showcasing interactive 3D particle canvas, dynamic project filters, experience timeline, and responsive contact integration.</p>
+      <h4>🌐 <a href="https://nafis-ak.github.io/">Official Personal Portfolio</a></h4>
+      <p>Panoramic developer portfolio featuring interactive canvas particles, project showcases, and resume access.</p>
       <p>
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-        <img src="https://img.shields.io/badge/CSS3%20Glass-264DE4?style=flat-square&logo=css3&logoColor=white" />
-        <img src="https://img.shields.io/badge/Live%20Site-38bdf8?style=flat-square" />
+        <code>JavaScript</code> &bull; <code>CSS3 Glass</code> &bull; <code>GitHub Pages</code>
       </p>
     </td>
   </tr>
@@ -137,7 +129,40 @@
 
 ---
 
-### 📊 GitHub Analytics &amp; Activity
+### 🔍 Interactive Deep Dives
+
+<details>
+  <summary><b>🚀 1. Full-Stack &amp; Enterprise Architecture</b> <i>(Click to expand)</i></summary>
+  <br />
+  <ul>
+    <li><b>Production-Grade Web Apps:</b> Built full-scale multi-branch POS and inventory platforms handling complex ledger states, barcode checkout pipelines, and granular RBAC (Role-Based Access Control).</li>
+    <li><b>Modern UI/UX:</b> Heavy focus on fluid micro-interactions, responsive mobile/desktop interfaces, and type-safe component design using React, TypeScript, and Tailwind CSS.</li>
+    <li><b>API &amp; Backend Engineering:</b> RESTful and microservice design patterns with Node.js, Express, FastAPI, PostgreSQL, and MySQL.</li>
+  </ul>
+</details>
+
+<details>
+  <summary><b>🧠 2. Applied AI, Machine Learning &amp; Clinical Healthcare</b> <i>(Click to expand)</i></summary>
+  <br />
+  <ul>
+    <li><b>Explainable AI (XAI):</b> Bridging the gap between "black-box" ML and clinical adoption using SHAP and LIME to explain diagnostic predictions transparently to clinicians.</li>
+    <li><b>Healthcare Diagnostics:</b> Developing predictive models for anemia detection, symptom-based triage, and clinical decision support.</li>
+    <li><b>Computer Vision &amp; NLP:</b> Experienced in image classification, feature extraction with OpenCV, and sentiment analysis text clustering pipelines.</li>
+  </ul>
+</details>
+
+<details>
+  <summary><b>⚙️ 3. Systems Engineering &amp; Compiler Design</b> <i>(Click to expand)</i></summary>
+  <br />
+  <ul>
+    <li><b>Compiler Engineering:</b> Architected <b>LogicScript</b> from scratch in Java, implementing lexical analysis (scanner), syntax analysis (recursive-descent AST parser), and runtime evaluation.</li>
+    <li><b>DevOps &amp; Tooling:</b> Proficient in Linux system administration, Docker containerization, Git workflows, and CI/CD automation.</li>
+  </ul>
+</details>
+
+---
+
+### 📊 Activity &amp; Stats
 
 <div align="center">
   <table border="0">
@@ -167,18 +192,14 @@
 
 ---
 
-### 🤝 Let's Connect &amp; Collaborate
+### 🤝 Let's Connect
 
 <p align="center">
-  I am always open to discussing new opportunities, full-stack &amp; AI collaborations, open-source projects, and engineering challenges.
-</p>
-
-<p align="center">
+  <a href="https://nafis-ak.github.io/">
+    <img src="https://img.shields.io/badge/Personal_Portfolio-38bdf8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  </a>
   <a href="https://www.linkedin.com/in/md-asif-khandoker-004431336/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://nafis-ak.github.io/asif-portfolio/">
-    <img src="https://img.shields.io/badge/Portfolio-38bdf8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
   </a>
   <a href="mailto:asifkhandoker87@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
@@ -193,5 +214,5 @@
 
 <br />
 
-<!-- CLEAN FOOTER WAVE -->
+<!-- CLEAN LIGHT SKY BLUE FOOTER WAVE -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0284c7,50:38bdf8,100:7dd3fc&height=90&section=footer" width="100%" alt="Footer Wave" />
